@@ -102,7 +102,7 @@ function viewToday() {
   };
   const sl = daily('sleep', d), vit = db.get('pref', 'vit'), took = daily('vit', d), due = L.vitDue(vit, log().vit, d), fd = foods(d), w = daily('water', d)?.n || 0;
   return `<div class="top"><div class="date"><button class="ib" data-act="shift" data-id="-1" aria-label="روز قبل">${i('prev')}</button><span>${DAYS[L.weekday(d)]} ${dayText(d)}</span><button class="ib" data-act="shift" data-id="1" aria-label="روز بعد"${now ? ' disabled' : ''}>${i('next')}</button></div>${cloud()}</div>
-  <section class="hero">${man(d)}<div class="say"><h1>${h(title)}</h1>${say}${any && sched().length ? `<br><button class="txt swap" data-act="swap">تمرین یه روز دیگه</button>` : ''}</div></section>
+  <section class="hero">${man(d)}<div class="say"><h1>${h(title)}</h1>${say}${any && sched().length ? `<br><button class="txt swap" data-act="swap">تمرین یه روز دیگه${i('next')}</button>` : ''}</div></section>
   <div class="cols"><section class="glass block"><h2>تمرین‌ها</h2><ul>${items.map(x => row(x.ex, x)).join('')}${extra.map(e => row(e)).join('')}</ul>${any ? `<button class="txt" data-act="free">${items.length || extra.length ? 'یه تمرین دیگه هم زدم' : 'ثبت یه تمرین'}</button>` : '<p class="note" style="padding-bottom:12px">هنوز تمرینی نداری.</p>'}</section>
   <section class="glass block"><h2>${now ? 'امروز چطور بود؟' : 'اون روز چطور بود؟'}</h2>
     <button class="row" data-act="sleep"><span class="grow"><b>خواب</b><small>${sl ? `از ${fa(sl.from)} تا ${fa(sl.to)}` : 'کی خوابیدی، کی بیدار شدی؟'}</small></span>${sl ? `<span class="kg">${hours(sl.min)}</span>` : `<span class="txt">ثبت</span>`}</button>
