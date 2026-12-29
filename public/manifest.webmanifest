@@ -1,0 +1,10 @@
+{
+  "id": "/", "name": "تمرین پویا", "short_name": "تمرین", "description": "برنامه‌ی هفتگی، رکوردها و پیوستگی",
+  "lang": "fa", "dir": "rtl", "start_url": "/", "scope": "/", "display": "standalone", "orientation": "any",
+  "background_color": "#D6E0F0", "theme_color": "#D6E0F0", "categories": ["fitness", "health"],
+  "icons": [
+    { "src": "/icons/192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icons/maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
